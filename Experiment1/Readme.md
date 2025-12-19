@@ -23,6 +23,6 @@ System.out.println("default bool value:"+obj.bool);
 }
 ```
 # OUTPUT
-[ EXPERIMENT 1 OUTPUT ](primitive.png)
+[ ! EXPERIMENT 1 OUTPUT ](primitive.png)
 
 
